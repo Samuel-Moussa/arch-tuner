@@ -25,10 +25,13 @@ The Results tab compares reports from **VPR, Vivado, Quartus and LibreLane**.
 - **Shows the rules.** Rules from the official tool documentation are shown in red.
 - **Marks the risky ones.** ⚠ means the setting has a high impact on the design.
 - **Shows the expected effect.** You see the direction in which a change is expected to push the result.
-- **Saves exactly.** Only the characters of the values you change are rewritten. You review a before/after diff, then download the new file and a backup of the original.
+- **Keeps linked settings in step.** When one value depends on another, Arch Tuner updates both and shows you, for example the switch-box and connection-box patterns when a VTR wire length changes.
+- **Saves exactly.** Only the characters of the values that change are rewritten. You review a before/after diff, then download the new file and a backup of the original.
 - **Compares real results.** Load a baseline report and one or more new reports side by side.
 
 ## How to use it
+
+Arch Tuner is a plain web page for modern browsers such as Firefox or Chrome, on Linux, Windows or macOS. Nothing needs to be installed.
 
 1. Open the [web page](https://samuel-moussa.github.io/arch-tuner/), or download `index.html` and open it in a browser.
 2. Load a supported file and change the values you want to test.
@@ -48,3 +51,7 @@ Your files never leave the browser. They are read and edited on your computer, a
 ## About this repository
 
 This repository holds the built page only. The readable source is not included.
+
+## License
+
+Free to use, all rights reserved. You may use Arch Tuner for any purpose, but copying, modifying or redistributing its code needs written permission. See [LICENSE](LICENSE).

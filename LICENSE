@@ -1,0 +1,30 @@
+Arch Tuner
+Copyright (c) 2026 Samuel Moussa. All rights reserved.
+
+Permission is granted, free of charge, to any person to use Arch Tuner, either
+through the published web page or by downloading index.html and opening it in
+a web browser, for any personal, academic or commercial purpose.
+
+This permission covers using the tool only. Without prior written permission
+from the copyright holder, you may not:
+  - copy, modify, translate, adapt or create derivative works of the software
+    or any part of its code;
+  - reverse engineer, decompile, deobfuscate or otherwise attempt to recover
+    its source code, except to the extent applicable law expressly permits
+    this despite this limitation;
+  - redistribute, sublicense, sell, rent or host the software, or make it
+    available to others as part of another product or service.
+
+Files that you open, edit or save with Arch Tuner remain yours. This licence
+gives the copyright holder no rights in them.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. ITS SUGGESTIONS ARE
+EXPECTED DIRECTIONS, NOT MEASUREMENTS; YOU ARE RESPONSIBLE FOR CHECKING EVERY
+CHANGE WITH YOUR OWN TOOL RUNS. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+For permission requests, open an issue in this repository.
