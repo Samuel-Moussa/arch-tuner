@@ -54,4 +54,9 @@ This repository holds the built page only. The readable source is not included.
 
 ## License
 
-Free to use, all rights reserved. You may use Arch Tuner for any purpose, but copying, modifying or redistributing its code needs written permission. See [LICENSE](LICENSE).
+- **Free** for personal, educational, academic and non-commercial research use.
+- **Credit required:** if Arch Tuner helped your published work, cite *Arch Tuner by Samuel Moussa*.
+- **Commercial use** (by a company, or in any paid product, service, course or contract work) needs a written agreement with the author first, which may include a licence fee or a revenue share.
+- Copying, modifying or redistributing the code needs written permission.
+
+See [LICENSE](LICENSE) for the full terms. For a commercial licence, open an issue in this repository.

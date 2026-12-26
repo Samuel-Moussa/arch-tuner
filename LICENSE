@@ -1,30 +1,54 @@
-Arch Tuner
+Arch Tuner License
 Copyright (c) 2026 Samuel Moussa. All rights reserved.
 
-Permission is granted, free of charge, to any person to use Arch Tuner, either
-through the published web page or by downloading index.html and opening it in
-a web browser, for any personal, academic or commercial purpose.
+1. Free non-commercial use
+   You may use Arch Tuner free of charge for personal, educational, academic
+   and non-commercial research purposes, either through the published web
+   page or by downloading index.html and opening it in a web browser.
 
-This permission covers using the tool only. Without prior written permission
-from the copyright holder, you may not:
-  - copy, modify, translate, adapt or create derivative works of the software
-    or any part of its code;
-  - reverse engineer, decompile, deobfuscate or otherwise attempt to recover
-    its source code, except to the extent applicable law expressly permits
-    this despite this limitation;
-  - redistribute, sublicense, sell, rent or host the software, or make it
-    available to others as part of another product or service.
+2. Credit
+   If Arch Tuner helped produce work that you publish or present (a paper,
+   thesis, report, talk, video, repository or product documentation), you
+   must credit it as:
+       "Arch Tuner by Samuel Moussa (https://github.com/Samuel-Moussa/arch-tuner)"
+   You may not remove or hide the author's name or this notice.
 
-Files that you open, edit or save with Arch Tuner remain yours. This licence
-gives the copyright holder no rights in them.
+3. Commercial use needs a written agreement
+   Commercial use means using Arch Tuner, or anything derived from it, by or
+   for a business, or as part of any paid product, service, course,
+   consulting or contract work, or in any other activity meant to earn
+   money. Before any commercial use you must contact the copyright holder
+   and obtain a signed written agreement. That agreement will set the
+   payment terms, which may include a licence fee or a share of the revenue
+   or profit connected with that use.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. ITS SUGGESTIONS ARE
-EXPECTED DIRECTIONS, NOT MEASUREMENTS; YOU ARE RESPONSIBLE FOR CHECKING EVERY
-CHANGE WITH YOUR OWN TOOL RUNS. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE
-LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
-CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
-SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+4. What you may not do without written permission
+   - copy, modify, translate, adapt or create derivative works of the
+     software or any part of its code;
+   - reverse engineer, decompile, deobfuscate or otherwise attempt to
+     recover its source code, except where applicable law expressly allows
+     this despite this limitation;
+   - redistribute, sublicense, sell, rent or host the software, or make it
+     available to others as part of another product or service.
 
-For permission requests, open an issue in this repository.
+5. Your files
+   Files that you open, edit or save with Arch Tuner remain yours. Except as
+   an agreement under section 3 may provide, this licence gives the
+   copyright holder no rights in them.
+
+6. Termination
+   Any use that breaks these terms ends your permission to use Arch Tuner.
+
+7. No warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. ITS SUGGESTIONS ARE
+   EXPECTED DIRECTIONS, NOT MEASUREMENTS; YOU ARE RESPONSIBLE FOR CHECKING
+   EVERY CHANGE WITH YOUR OWN TOOL RUNS. IN NO EVENT SHALL THE COPYRIGHT
+   HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+   ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+   CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+Contact: for commercial licences and permission requests, open an issue in
+this repository or contact the author through
+https://github.com/Samuel-Moussa.
